@@ -1,6 +1,0 @@
-This is a demo file to test git.
-
-git add
-git commit
-git config
-git reset --hard @@@@
